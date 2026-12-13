@@ -10,7 +10,8 @@ import styles from "./page.module.css";
 export const metadata = buildMetadata({
   title: "O nama",
   description:
-    "Glow Atelier - ekskluzivni kozmetički salon u Rijeci za lasersku epilaciju, Hydrafacial, Head Spa i oblikovanje tijela, uz vrhunsku tehnologiju i individualan pristup.",
+    // Hydrafacial version: "Glow Atelier - ekskluzivni kozmetički salon u Rijeci za lasersku epilaciju, Hydrafacial, Head Spa i oblikovanje tijela, uz vrhunsku tehnologiju i individualan pristup.",
+    "Glow Atelier - ekskluzivni kozmetički salon u Rijeci za lasersku epilaciju, Head Spa i oblikovanje tijela, uz vrhunsku tehnologiju i individualan pristup.",
   path: "/o-nama",
 });
 

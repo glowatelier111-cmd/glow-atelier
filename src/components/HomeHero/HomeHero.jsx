@@ -66,7 +66,8 @@ export default function HomeHero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: afterWords - 0.15, ease: [0.16, 1, 0.3, 1] }}
         >
-          Laserska epilacija, Hydrafacial, Head Spa i tretmani oblikovanja tijela — uz besplatnu konzultaciju i
+          {/* Hydrafacial version: Laserska epilacija, Hydrafacial, Head Spa i tretmani oblikovanja tijela — uz besplatnu konzultaciju i */}
+          Laserska epilacija, Head Spa i tretmani oblikovanja tijela — uz besplatnu konzultaciju i
           individualan pristup svakom klijentu.
         </motion.p>
 

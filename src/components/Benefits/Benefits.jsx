@@ -19,7 +19,8 @@ const benefits = [
   },
   {
     title: "Moderna oprema",
-    text: "Laser, Hydrafacial i tretmani oblikovanja tijela objedinjeni su na jednoj lokaciji u Rijeci.",
+    // Hydrafacial version: text: "Laser, Hydrafacial i tretmani oblikovanja tijela objedinjeni su na jednoj lokaciji u Rijeci.",
+    text: "Laser, Head Spa i tretmani oblikovanja tijela objedinjeni su na jednoj lokaciji u Rijeci.",
   },
   {
     title: "Visoka higijena",

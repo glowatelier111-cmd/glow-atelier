@@ -18,11 +18,14 @@ export const defaultFaqs = [
     answer:
       "Da, uz oprez. Preporučujemo izbjegavati direktno sunčanje i solarij nekoliko dana prije i poslije tretmana te koristiti zaštitu s visokim faktorom kako bi koža ostala sigurna, a rezultat što bolji.",
   },
+  // Hydrafacial temporarily removed — uncomment to restore.
+  /*
   {
     question: "Što točno uključuje Hydrafacial tretman i kome je namijenjen?",
     answer:
       "Hydrafacial kombinira čišćenje, piling i duboku hidrataciju kože u jednom tretmanu bez razdoblja oporavka, pa je pogodan za gotovo svaki tip kože. Idealan je kad želite brz, uredan 'refresh' lica prije nekog događaja ili kao redovitu njegu.",
   },
+  */
   {
     question: "Kome su namijenjeni tretmani oblikovanja tijela i je li postupak neugodan?",
     answer:

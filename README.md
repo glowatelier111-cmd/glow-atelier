@@ -1,6 +1,6 @@
 # Glow Atelier
 
-Marketing website for **Glow Atelier**, a beauty salon in Rijeka, Croatia offering laser hair removal (laserska epilacija), Hydrafacial, Tesla/HIEMT body-sculpting treatments, and Head Spa rituals. Built with Next.js App Router, targeted at paid Google/Meta ad traffic — no CMS, no booking calendar, no e-commerce.
+Marketing website for **Glow Atelier**, a beauty salon in Rijeka, Croatia offering laser hair removal (laserska epilacija), Tesla/HIEMT body-sculpting treatments, and Head Spa rituals. Built with Next.js App Router, targeted at paid Google/Meta ad traffic — no CMS, no booking calendar, no e-commerce.
 
 ## Stack
 

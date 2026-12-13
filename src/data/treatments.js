@@ -101,6 +101,8 @@ export const treatments = [
       },
     ],
   },
+  // Hydrafacial temporarily removed — uncomment to restore (page /tretmani/hydrafacial, menu, price list, booking form, sitemap).
+  /*
   {
     slug: "hydrafacial",
     title: "Hydrafacial",
@@ -187,6 +189,7 @@ export const treatments = [
       },
     ],
   },
+  */
   {
     slug: "oblikovanje-tijela",
     title: "Oblikovanje tijela",

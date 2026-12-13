@@ -22,7 +22,8 @@ export default function Footer() {
             />
             <p>Dubrovačka ulica 1, 51000 Rijeka</p>
             <p className={styles.tagline}>
-              Kozmetički salon za lasersku epilaciju, Hydrafacial, Head Spa i tretmane oblikovanja tijela.
+              {/* Hydrafacial version: Kozmetički salon za lasersku epilaciju, Hydrafacial, Head Spa i tretmane oblikovanja tijela. */}
+              Kozmetički salon za lasersku epilaciju, Head Spa i tretmane oblikovanja tijela.
             </p>
             <a
               className={styles.social}

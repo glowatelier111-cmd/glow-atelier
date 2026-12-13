@@ -36,7 +36,8 @@ export default async function Image() {
             color: "#dccfbe",
           }}
         >
-          Laserska epilacija · Hydrafacial · Head Spa · Oblikovanje tijela
+          {/* Hydrafacial version: Laserska epilacija · Hydrafacial · Head Spa · Oblikovanje tijela */}
+          Laserska epilacija · Head Spa · Oblikovanje tijela
         </div>
         <div
           style={{
